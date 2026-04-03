@@ -1,0 +1,24 @@
+[
+  {
+    "name": "2.4\" TFT LCD Module",
+    "image": "/assets/images/lcd-24.jpg",
+    "specs": {
+      "Interface": "SPI",
+      "Voltage": "3.3V",
+      "Resolution": "240x320",
+      "Size": "2.4 inch"
+    },
+    "description": "Compact LCD module with bright output for handheld controls and IoT devices."
+  },
+  {
+    "name": "16x2 Character LCD",
+    "image": "/assets/images/lcd-16x2.jpg",
+    "specs": {
+      "Interface": "I2C / Parallel",
+      "Voltage": "5V",
+      "Backlight": "Blue",
+      "Operating Temp": "-20°C to 70°C"
+    },
+    "description": "Industry-standard character display ideal for instrumentation and utility panels."
+  }
+]
