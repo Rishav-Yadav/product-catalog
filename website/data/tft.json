@@ -1,0 +1,12 @@
+[
+  {
+    "name": "3.5\" IPS TFT Display",
+    "image": "/assets/images/tft-35.jpg",
+    "specs": {
+      "Resolution": "320x480",
+      "Interface": "RGB",
+      "Brightness": "500 nits"
+    },
+    "description": "Wide viewing-angle display for HMI and control systems."
+  }
+]

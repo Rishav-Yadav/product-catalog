@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Capacitive Fingerprint Sensor",
+    "image": "/assets/images/fingerprint-cap.jpg",
+    "specs": {
+      "Interface": "UART",
+      "Voltage": "3.3V",
+      "Match Time": "< 0.8s"
+    },
+    "description": "Compact biometric module with quick enrollment and matching."
+  }
+]

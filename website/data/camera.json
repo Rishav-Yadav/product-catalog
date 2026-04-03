@@ -1,0 +1,12 @@
+[
+  {
+    "name": "5MP Autofocus Camera",
+    "image": "/assets/images/camera-5mp.jpg",
+    "specs": {
+      "Sensor": "1/4 inch CMOS",
+      "Output": "MIPI CSI-2",
+      "Focus": "Autofocus"
+    },
+    "description": "High-detail camera module for embedded vision applications."
+  }
+]
